@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plan Your Visit - Wisconsin Craft Beer &amp; Cheese Trail</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== SKIP NAVIGATION ===== -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <div class="container">
+      <p>Wisconsin Craft Beer &amp; Cheese Trail</p>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="trail-stops.html">Trail Stops</a></li>
+          <li><a href="plan-your-visit.html" aria-current="page">Plan Your Visit</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container" tabindex="-1">
+
+    <!-- ===== INTRO ===== -->
+    <section id="intro">
+      <h1>Plan Your Visit</h1>
+      <p>Tell us a bit about your trip and we'll send back a suggested route based on the stops, distance, and time you have available.</p>
+      <img src="images/beer-flight.png" alt="A sample flight of four small beer glasses lined up on a wooden tasting board" width="440">
+    </section>
+
+    <!-- ===== PLANNING FORM ===== -->
+    <section id="plan-form">
+      <h2>Trip Planning Form</h2>
+
+      <form action="#" method="post">
+
+        <div>
+          <label for="full-name">Full Name</label><br>
+          <input type="text" id="full-name" name="full-name" placeholder="Jane Doe" required>
+        </div>
+
+        <div>
+          <label for="email">Email Address</label><br>
+          <input type="email" id="email" name="email" placeholder="jane@example.com" required>
+        </div>
+
+        <div>
+          <label for="visit-date">Preferred Visit Date</label><br>
+          <input type="date" id="visit-date" name="visit-date" required>
+        </div>
+
+        <div>
+          <label for="group-size">Number in Your Group</label><br>
+          <input type="number" id="group-size" name="group-size" min="1" max="20" value="2">
+        </div>
+
+        <!-- fieldset + legend groups related radio buttons under one accessible name -->
+        <fieldset>
+          <legend>How Much Time Do You Have?</legend>
+          <input type="radio" id="time-half" name="trip-length" value="half-day" required>
+          <label for="time-half">Half Day (2-3 stops)</label><br>
+          <input type="radio" id="time-full" name="trip-length" value="full-day">
+          <label for="time-full">Full Day (4-5 stops)</label><br>
+          <input type="radio" id="time-weekend" name="trip-length" value="weekend">
+          <label for="time-weekend">Full Weekend (all regions)</label>
+        </fieldset>
+
+        <!-- optgroup organizes the region list into labeled categories -->
+        <div>
+          <label for="region">Starting Region</label><br>
+          <select id="region" name="region">
+            <optgroup label="Southern Wisconsin">
+              <option value="madison">Madison Area</option>
+              <option value="green-county">Green County</option>
+            </optgroup>
+            <optgroup label="Eastern Wisconsin">
+              <option value="fox-valley">Fox Valley</option>
+              <option value="door-county">Door County</option>
+              <option value="milwaukee">Milwaukee Area</option>
+            </optgroup>
+          </select>
+        </div>
+
+        <!-- Same fieldset + legend pattern used again for a checkbox group -->
+        <fieldset>
+          <legend>What Are You Most Interested In?</legend>
+          <input type="checkbox" id="interest-beer" name="interests" value="beer">
+          <label for="interest-beer">Craft Beer Tastings</label><br>
+          <input type="checkbox" id="interest-cheese" name="interests" value="cheese">
+          <label for="interest-cheese">Cheese Tastings</label><br>
+          <input type="checkbox" id="interest-tours" name="interests" value="tours">
+          <label for="interest-tours">Guided Tours</label>
+        </fieldset>
+
+        <div>
+          <label for="notes">Anything Else We Should Know?</label><br>
+          <textarea id="notes" name="notes" rows="4" placeholder="Dietary restrictions, accessibility needs, or specific stops you'd like included."></textarea>
+        </div>
+
+        <button type="submit">Request My Itinerary</button>
+
+      </form>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p class="container"><small>&copy; 2026 Wisconsin Craft Beer &amp; Cheese Trail. For educational use. Questions? Contact us at info@example.com.</small></p>
+  </footer>
+
+</body>
+</html>
