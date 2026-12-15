@@ -67,6 +67,8 @@ figure {
 img {
   max-width: 100%;
   height: auto;
+  border-radius: 10px;
+  box-shadow: 3px 3px 8px gray;
 }
 
 /* Keyboard access */
@@ -108,6 +110,7 @@ nav a {
   padding: 0.5rem 0.75rem;
   color: var(--white);
   text-decoration: none;
+  border-radius: 8px;
 }
 
 nav a[aria-current="page"] {
@@ -165,7 +168,20 @@ button {
   cursor: pointer;
 }
 
-/* Show the navigation links side by side on wider screens. */
+button:hover {
+  background-color: var(--gold);
+  color: var(--green);
+}
+
+footer {
+  text-align: center;
+}
+
+fieldset, input, select, textarea, button {
+  border-radius: 8px;
+}
+
+/* Place the menu links in a row on wider screens. */
 @media (min-width: 768px) {
   nav ul {
     flex-direction: row;
